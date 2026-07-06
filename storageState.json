@@ -1,0 +1,38 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://dtbx-backoffice-portal-microfrontend-uat-eatta-client.azurewebsites.net",
+      "localStorage": [
+        {
+          "name": "otpExpiry",
+          "value": "2026-07-02T14:32:14.28827397"
+        },
+        {
+          "name": "accessToken",
+          "value": "eyJraWQiOiIzMDY2NDNjYy0xNzhkLTQzOWUtYjdkOS0zZmY0MTBkYzYxYTEiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJ0anVuaW9yIiwiY2xpZW50TmFtZSI6IkVtcGlyZSBLZW55YSAoRVBaKSBMdGQiLCJpc3MiOiJodHRwczovL3VhdC5kdGJhZnJpY2EuY29tL2FwaS9hdXRoIiwiY2hhbm5lbCI6IldFQiIsImV4dF9zeXNfaWQiOiJFS0wiLCJwcm9maWxlVGVuYW50T3JnYW5pemF0aW9uSWQiOiJkZGQ5NmFhYi04NGRhLTRkN2YtODM4Zi1lZjRhZWJhOGNiN2YiLCJzb3VyY2UiOiJlYXR0YSIsInN1YmplY3RUeXBlIjoiQXVzciIsImF1dGhvcml0aWVzIjpbIlVTRVIiXSwiYXVkIjoiNjYzZDhjODEtZmZmZS00NTkwLThhOTMtMmU2NzY4ZDYyNWZhIiwiY3VzdG9tZXJUeXBlIjoiR2VuZXJhbCIsIm5iZiI6MTc4Mjk5MTgzOSwiY2xpZW50VHlwZSI6IkJ1eWVyIiwic2NvcGUiOlsiZWF0dGEiXSwicHJvZmlsZVRlbmFudE9yZ05hbWUiOiJFbXBpcmUgS2VueWEgKEVQWikgTHRkIiwibmFtZSI6IlRlZCAzMjQzNTY0MzIyIiwiZXhwIjoxNzgyOTkyMTM5LCJzdWJqZWN0VHlwZUlkIjoiMWJjMGEyNTQtODcyYS00OTgwLTljYTItNGI4ZTRmZDU3NDk5IiwiaWF0IjoxNzgyOTkxODM5LCJqdGkiOiIzYTE5MzQ0MS05MGJiLTQzZDktOWQ5My1mMmFkYmYzMzFlOGMiLCJ0S2V5IjoiNmMzOGQ0NGEtZmU4Yi00ZTlhLTgxODktYWJlM2Y1MGUyNTk2IiwiZW1haWwiOiJ0b2Rlcm9AZHRiYWZyaWNhLmNvbSIsInVzZXJuYW1lIjoidGp1bmlvciJ9.ZGo6fSuzHymbAB7DM1tLeZ_InDEIZnAzuyJU8_wpHEFfjKc1ORhH6-CQz7JXGc2Fc3PcqXcKq-yNqSfIUVv_jvFpFrKmZODKwpQ6L_IK7SYPKJxeVMVghrpj6q-hKKzsbBFgixt4ktVLoKQI7vDa7YJMmJg_LDfaaV6tAH5mWoW83UDNiAFjqAYulv9SGiyUgoghwZQTyR_-xRB5bPalpsgSQgq5U0FOg1rh-352vgqgpZ8wmrP6zWzFJVreL6QVw9rRmipaZ_sKJJBRFMieUOsTJCvZI6rm9JWsGygEvXGGWavfkJVKyiJzaD3EvMcN-AL3obPnWfaN8lqAiVw7UA"
+        },
+        {
+          "name": "deliveryMode",
+          "value": "EMAIL"
+        },
+        {
+          "name": "maskedContact",
+          "value": "to****@dtbafrica.com"
+        },
+        {
+          "name": "refreshToken",
+          "value": "uqACobu_1Znj9PGIktA7Ir78egxpqlLRlfeWSRpwxmoV2yV174j_g-C2wufSI3UgvVJfa5tCP3KnybUEAvJtFdGTrcR77g2UdXK21IsMGuHy226fDl0sQcEQqjkbwByz"
+        },
+        {
+          "name": "userInfo",
+          "value": "{\"username\":\"tjunior\",\"email\":\"todero@dtbafrica.com\",\"phoneNumber\":\"745911412\",\"notificationDeliveryMode\":\"EMAIL\"}"
+        },
+        {
+          "name": "persist:backoffice",
+          "value": "{\"navigation\":\"{\\\"switchToCustomerDetails\\\":{\\\"customer\\\":null,\\\"open\\\":false,\\\"isPendingCustomer\\\":false},\\\"switchToUserDetails\\\":{\\\"open\\\":false,\\\"user\\\":null},\\\"switchToRoleDetails\\\":{\\\"open\\\":false,\\\"role\\\":null,\\\"type\\\":\\\"\\\"},\\\"isSidebarCollapsed\\\":false,\\\"documentToggle\\\":{\\\"open\\\":false,\\\"imageUrl\\\":\\\"\\\"}}\",\"auth\":\"{\\\"isLoadingLogin\\\":false,\\\"isLoginSuccess\\\":false,\\\"loginErrorMessage\\\":\\\"\\\",\\\"isLoginError\\\":false,\\\"decodedToken\\\":{\\\"sub\\\":\\\"tjunior\\\",\\\"clientName\\\":\\\"Empire Kenya (EPZ) Ltd\\\",\\\"iss\\\":\\\"https://uat.dtbafrica.com/api/auth\\\",\\\"channel\\\":\\\"WEB\\\",\\\"ext_sys_id\\\":\\\"EKL\\\",\\\"profileTenantOrganizationId\\\":\\\"ddd96aab-84da-4d7f-838f-ef4aeba8cb7f\\\",\\\"source\\\":\\\"eatta\\\",\\\"subjectType\\\":\\\"Ausr\\\",\\\"authorities\\\":[\\\"USER\\\"],\\\"aud\\\":\\\"663d8c81-fffe-4590-8a93-2e6768d625fa\\\",\\\"customerType\\\":\\\"General\\\",\\\"nbf\\\":1782991839,\\\"clientType\\\":\\\"Buyer\\\",\\\"scope\\\":[\\\"eatta\\\"],\\\"profileTenantOrgName\\\":\\\"Empire Kenya (EPZ) Ltd\\\",\\\"name\\\":\\\"Ted 3243564322\\\",\\\"exp\\\":1782992139,\\\"subjectTypeId\\\":\\\"1bc0a254-872a-4980-9ca2-4b8e4fd57499\\\",\\\"iat\\\":1782991839,\\\"jti\\\":\\\"3a193441-90bb-43d9-9d93-f2adbf331e8c\\\",\\\"tKey\\\":\\\"6c38d44a-fe8b-4e9a-8189-abe3f50e2596\\\",\\\"email\\\":\\\"todero@dtbafrica.com\\\",\\\"username\\\":\\\"tjunior\\\"},\\\"channelModules\\\":[],\\\"userInfo\\\":{\\\"username\\\":\\\"tjunior\\\",\\\"email\\\":\\\"todero@dtbafrica.com\\\",\\\"phoneNumber\\\":\\\"745911412\\\",\\\"notificationDeliveryMode\\\":\\\"EMAIL\\\"}}\",\"openApi\":\"{\\\"queries\\\":{},\\\"mutations\\\":{},\\\"provided\\\":{\\\"tags\\\":{},\\\"keys\\\":{}},\\\"subscriptions\\\":{},\\\"config\\\":{\\\"online\\\":true,\\\"focused\\\":true,\\\"middlewareRegistered\\\":true,\\\"refetchOnFocus\\\":true,\\\"refetchOnReconnect\\\":false,\\\"refetchOnMountOrArgChange\\\":1,\\\"keepUnusedDataFor\\\":60,\\\"reducerPath\\\":\\\"openApi\\\",\\\"invalidationBehavior\\\":\\\"delayed\\\"}}\",\"clientSecureAPI\":\"{\\\"queries\\\":{},\\\"mutations\\\":{},\\\"provided\\\":{\\\"tags\\\":{},\\\"keys\\\":{}},\\\"subscriptions\\\":{},\\\"config\\\":{\\\"online\\\":true,\\\"focused\\\":true,\\\"middlewareRegistered\\\":true,\\\"refetchOnFocus\\\":true,\\\"refetchOnReconnect\\\":false,\\\"refetchOnMountOrArgChange\\\":1,\\\"keepUnusedDataFor\\\":60,\\\"reducerPath\\\":\\\"clientSecureAPI\\\",\\\"invalidationBehavior\\\":\\\"delayed\\\"}}\",\"_persist\":\"{\\\"version\\\":-1,\\\"rehydrated\\\":true}\"}"
+        }
+      ]
+    }
+  ]
+}
