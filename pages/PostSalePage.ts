@@ -33,12 +33,12 @@ export class PostSalePage {
     this.postsaleHeading = page.getByText('Post-Sale');
     this.saleTitle = page.getByText(/Main sale of/);
     this.lotCount = page.getByText(/Showing \d+ Lots/);
-    this.yearDropdown = page.getByRole('option', { name: 'open' });
-    this.auctionDropdown = page.getByRole('button', { name: 'Open' });
+    this.yearDropdown = page.getByRole('combobox', { name: 'Year' });
+    this.auctionDropdown = page.getByRole('combobox', { name: 'Auction' });
     this.searchfilter = page.getByRole('textbox', { name: 'Search Lot Number' });
-    this.producerDropdown = page.getByRole('combobox', { name: 'Search and select producer' });
-    this.BrokerDropdown = page.getByRole('combobox', { name: 'Select Broker..' });
-    this.statusmenu = page.getByText('Select Status').locator('..');
+    this.producerDropdown = page.getByRole('combobox', { name: 'Select Producer Name' });
+    this.BrokerDropdown = page.getByRole('combobox', { name: 'Select Broker Name..' });
+    this.statusmenu = page.getByText('All');
     this.downloadFileButton = page.locator('#composition-button')
     this.salesMenu = page.getByText('Sales', { exact: true });
     this.invoicesMenu = page.getByText('Invoices', { exact: true });

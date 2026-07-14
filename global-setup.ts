@@ -7,10 +7,7 @@ import { credentials } from './pages/variables';
 
 export default async function globalSetup() {
 
-    const browser = await chromium.launch({
-        executablePath: 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
-        slowMo: 700
-    });
+    const browser = await chromium.launch({slowMo:700});
 
     const context = await browser.newContext();
     const page = await context.newPage();

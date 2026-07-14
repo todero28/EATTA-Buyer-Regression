@@ -16,7 +16,7 @@ export default defineConfig({
 
     headless: false,
     launchOptions: {
-      slowMo: 700, // 700ms delay per action
+      slowMo: 1000, // 700ms delay per action
     },
   },
 
@@ -26,7 +26,7 @@ export default defineConfig({
       use: {
         ...devices['Desktop Chrome'],
         channel: 'chrome',
-        video: 'retain-on-failure'
+        video: 'on'
       },
     },
 

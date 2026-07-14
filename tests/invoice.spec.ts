@@ -26,17 +26,16 @@ test.only('Verify invoice page loads and basic actions work', async ({ page }) =
 
     // Verify yeardrop down option
     await page.getByRole('button', { name: 'Open' }).first().click();
-    await page.pause();
     await page.getByRole('option', { name: '2026' }).click();
-
-
+await page.getByRole('combobox', { name: 'Auction' }).click();
+await page.getByRole('option', { name: '/23' }).click();
 
     // verify search by lot number
     await page.getByText('By Invoice Number').click();
     await page.getByRole('option', { name: 'By Lot Number' }).click();
     await page.getByRole('textbox', { name: 'Search Lot Number' }).click();
-    await page.getByRole('textbox', { name: 'Search Lot Number' }).fill('56232');
-    await page.getByText('56232').check();
+    await page.getByRole('textbox', { name: 'Search Lot Number' }).fill('6785026');
+    await page.getByText('6785026').check();
 
     // Verify that  correct exact number of lots 
     await expect(page.getByText(/\d+ Lots in cart/)).toBeVisible({ timeout: 3000 });

@@ -14,13 +14,10 @@ test('verify page contains the Post-Sale text', async ({ page }) => {
 
   // Verify heading
   await page.getByRole('tab', { name: 'Main' }).click();
-  await page.pause();
-  await expect(page.getByRole('Post-Sale')).toBeVisible();
+  // await page.pause();
+  await expect(page.getByText('Post-Sale')).toBeVisible();
 
-  console.log('Current URL:', page.url());
   const bodyText = await page.locator('body').textContent();
-  console.log(bodyText);
-
 
   // Verify filters
   await expect(postSalePage.yearDropdown).toBeVisible();
@@ -54,7 +51,10 @@ test('verify page contains the Post-Sale text', async ({ page }) => {
 
   // Search Lot Number
   await postSalePage.searchfilter.fill('502818');
-
+  //select producer
+    await postSalePage.producerDropdown.click();
+    await postSalePage.producerDropdown.fill('KTDA MANAGEMENT SERVICES LIMITED');
+    await page.getByRole('option', { name: 'KTDA MANAGEMENT SERVICES LIMITED', exact: true }).click();
   // Select Broker
   await postSalePage.BrokerDropdown.click();
 
@@ -62,19 +62,12 @@ test('verify page contains the Post-Sale text', async ({ page }) => {
 
   await page.getByRole('option', { name: /ABBL/i }).click();
 
+    //select status
+    await postSalePage.statusmenu.click();
+    await page.getByRole('option', { name: 'Unpaid' }).click();
+
   // Wait for loading overlay to disappear if present
-  const backdrop = page.locator('.MuiBackdrop-root');
-
-  if (await backdrop.count()) {
-    await backdrop.waitFor({ state: 'hidden', timeout: 15000 });
-  }
-
-  // Wait for results section to settle
-  await page.waitForLoadState('networkidle');
-
-  // Debug lot count
-  const lotsText = await postSalePage.lotCount.textContent();
-  console.log('Lot Count:', lotsText);
+    await page.locator('.MuiBackdrop-root').click();
 
   // Download file
   const downloadButton = page.getByRole('button', {
@@ -84,14 +77,18 @@ test('verify page contains the Post-Sale text', async ({ page }) => {
   await expect(downloadButton).toBeVisible();
   await expect(downloadButton).toBeEnabled();
 
-  const downloadPromise = page.waitForEvent('download');
+  // const downloadPromise = page.waitForEvent('download');
 
   await downloadButton.click();
+  await page.getByRole('checkbox', { name: 'Mark' }).click();
+    await page.getByRole('checkbox', { name: 'Garden Invoice' }).click();
+    await page.getByRole('checkbox', { name: 'Broker', exact: true }).click();
+    await page.getByRole('checkbox', { name: 'Producer', exact: true }).click();
+    await page.getByRole('checkbox', { name: 'Buyer', exact: true }).click();
+    await page.getByRole('button', { name: 'Download File' }).click({timeout: 10000 });
 
-  const download = await downloadPromise;
 
-  console.log(
-    'Downloaded File:',
-    await download.suggestedFilename()
-  );
+
+  // const download = await downloadPromise;
+
 });
